@@ -37,6 +37,10 @@ The high-contrast themes are left as they are.
 
 Every theme also gets string lights under the page header, a snow-capped logo, a decorated tree, a snowman and gift boxes in the bottom-left corner of the sidebar, and light snowfall. Click the snowman to turn the snow off or on; each browser remembers the choice. Severity and status colours are never changed, and people who ask their system for reduced motion get no snowfall by default.
 
+![Silent Night on the Dark blue theme](preview-winter-night.png)
+
+![Frosty Morning on the Blue theme](preview-winter-frost.png)
+
 **To install:**
 
 **Script:** unzip the archive and run sudo sh install.sh.
